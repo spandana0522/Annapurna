@@ -1,0 +1,1 @@
+Annapurna is a web-based surplus food supply management system that connects food donors, NGOs, and those who need it in real time. The major goal of this initiative is to eliminate food waste and ensure effective redistribution of surplus food to those in need.
